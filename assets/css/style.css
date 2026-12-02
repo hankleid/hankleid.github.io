@@ -8,6 +8,11 @@ body {
   margin-bottom: 2px;
 }
 
+/* Keep the thumbnail column at its set width instead of letting the text squeeze it */
+.pub-row .abbr {
+  flex-shrink: 0;
+}
+
 /* Publication thumbnail images */
 .teaser {
   width: 100%;
@@ -54,7 +59,7 @@ a:hover {
 
 #about-me {
   text-align: left;
-  margin-bottom: 25px;
+  margin-bottom: 15px; /* was 25px */
 }
 
 /* News section */
@@ -77,8 +82,10 @@ a:hover {
   /* color: #5587b9; */
   color: #4a8a85;
   /* font-weight: bold; */
-  font-size: 18px;
-  font-family: Georgia
+  /* font-size: 18px; */
+  /* font-family: Georgia */
+  font-size: inherit;
+  font-family: inherit;
 }
 
 .full-pubs-text {
@@ -306,33 +313,44 @@ body {
     }
 
 h3, h4, h5, h6 {
-  font-weight: 600;
-  color:#043361;
+  /* font-weight: 600; */
+  font-weight: bold;
+  /* color:#043361; blue */
+  color: inherit;
   margin:0 0 20px;
 }
 
 h1 {
-  font-weight: 550;
-  font-family: Georgia, serif;
-  color:#043361;
+  /* font-weight: 550; */
+  font-weight: bold;
+  /* font-family: Georgia, serif; */
+  font-family: Helvetica, sans-serif;
+  /* color:#043361; blue */
+  color: inherit;
   margin:0 0 20px;
 }
 
 h2 {
-  color:#043361;
-  font-family: Georgia, serif;
-  font-weight: 500;
+  /* color:#043361; blue */
+  color: inherit;
+  /* font-family: Georgia, serif; */
+  font-family: Helvetica, sans-serif;
+  /* font-weight: 500; */
+  font-weight: bold;
   margin:2px 0px 15px;
-  font-size: 157%;
+  /* font-size: 157%; previous size */
+  font-size: 120%;
 }
 
 @media (prefers-color-scheme: dark) {
   h1, h3, h4, h5, h6 {
-    color:rgb(62, 183, 240);
+    /* color:rgb(62, 183, 240); blue */
+    color: inherit;
   }
 
   h2 {
-    color:rgb(62, 183, 240);
+    /* color:rgb(62, 183, 240); blue */
+    color: inherit;
   }
 }
 

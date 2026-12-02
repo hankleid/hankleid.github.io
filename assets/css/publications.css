@@ -62,7 +62,8 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li .author-notes { font-style: italic; font-size: 12px; margin-left: 10px}
 
-.publications ol.bibliography li .periodical { margin-top: 10px; font-family: Georgia; color:#4a8a85; font-size: 16px}
+/* .publications ol.bibliography li .periodical { margin-top: 10px; font-family: Georgia; color:#4a8a85; font-size: 16px} serif version */
+.publications ol.bibliography li .periodical { margin-top: 10px; font-family: Helvetica, sans-serif; color:#4a8a85; font-size: 16px}
 
 .publications ol.bibliography li .pub-news { margin-top: 10px }
 
@@ -87,5 +88,5 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li div.abstract.hidden.open { border-color: var(--global-text-color); }
 
-.publications ol.bibliography li .teaser { border-radius: 5px; box-shadow: 3px 3px 6px #888; height: 175px; width: 500px; margin-top: 5px; margin-left: 5px; margin-bottom: 5px; object-fit: cover; }
+.publications ol.bibliography li .teaser { border-radius: 5px; box-shadow: 3px 3px 6px #888; height: 175px; width: 247px; /* was 500px; 247 = 175px height x ModelDiscovery aspect ratio (2206/1564) */ margin-top: 5px; margin-left: 5px; margin-bottom: 5px; object-fit: cover; }
 /* cover, contain, fill, scale-down */
